@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Library</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f4f6f9; font-family: Arial; }
+        .header { background: #343a40; color: white; padding: 15px; }
+        .card { border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+<div class="header d-flex justify-content-between">
+    <h4>Library System</h4>
+    <a class="btn btn-danger" href="/logout">Logout</a>
+</div>
+<div class="container mt-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <h5>Books API</h5>
+                <p>Manage books via Postman</p>
+                <a class="btn btn-primary" href="/swagger-ui.html">Open Swagger</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <h5>Admin Panel</h5>
+                <p>Manage users</p>
+                <a class="btn btn-warning" href="/admin/users">Open Admin</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <h5>H2 Database</h5>
+                <p>Open database console</p>
+                <a class="btn btn-success" href="/h2">Open H2</a>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-4 text-center">
+                <h5>API Books</h5>
+                <p>View API endpoint</p>
+                <a class="btn btn-dark" href="/api/books">Open API</a>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
